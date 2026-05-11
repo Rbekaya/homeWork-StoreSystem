@@ -1,6 +1,6 @@
 import React from 'react';
 
-function ChartBarr({ productList = [] }) {
+function CategoryChartBar({ productList = [] }) {
 
   const categories = {};
 
@@ -34,7 +34,6 @@ function ChartBarr({ productList = [] }) {
               className="d-flex flex-column align-items-center justify-content-end"
             >
 
-              {/* BAR */}
               <div
                 className="bg-success rounded shadow"
                 style={{
@@ -44,7 +43,6 @@ function ChartBarr({ productList = [] }) {
                 }}
               />
 
-              {/* LABEL */}
               <div className="text-light text-center mt-2 fs-5">
                 {key}
               </div>
@@ -62,4 +60,4 @@ function ChartBarr({ productList = [] }) {
   );
 }
 
-export default ChartBarr;
+export default CategoryChartBar;

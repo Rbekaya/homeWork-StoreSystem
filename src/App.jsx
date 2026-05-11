@@ -1,12 +1,11 @@
 import './App.css';
-import ProductForm from './components/newProduct/ProductForm.jsx';
-
+import NewProduct from './components/newProduct/NewProduct.jsx';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 function App() {
- return (
-    <div>
-      <h1>Shopping Website</h1>
-      <ProductForm />
+  return (
+    <div className="bg-secondary min-vh-100">
+      <NewProduct />
     </div>
   );
 }
